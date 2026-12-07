@@ -243,3 +243,4 @@ wandb/
 *.synctex.gz
 *.fls
 *.fdb_latexmk
+*.zip
