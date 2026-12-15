@@ -235,6 +235,9 @@ figures/
 data/
 wandb/
 
+# Result files
+*.json
+
 # LaTeX report sources and build files
 *.tex
 *.aux
